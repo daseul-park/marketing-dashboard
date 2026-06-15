@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+streamlit.log
+*.png
+.playwright-mcp/
+.DS_Store
